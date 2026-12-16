@@ -1,25 +1,44 @@
 /
-├── index.html
-├── style.css
+├── index.html                        ← разметка страницы, подключение style.css и script.js
+├── style.css                         ← стили (светлая/тёмная тема, адаптив)
+├── script.js                         ← vanilla JS (модалка галереи, бургер, тема, активный пункт меню, прогресс скролла)
+├── README.md
+├── struct.txt
+├── .nojekyll                         ← служебный файл GitHub Pages
+├── robots.txt
+├── sitemap.xml
+├── googlea0d621d766b55184.html       ← подтверждение прав Google Search Console
 ├── fonts/
-│   ├── ubuntu.woff2
-│   └── open-sans.woff2
+│   ├── Pobeda-Regular.woff2          ← используется (@font-face, 400)
+│   ├── Pobeda-Bold.woff2             ← используется (@font-face, 700)
+│   ├── Roboto-Black.woff2            ← не используется
+│   ├── Roboto-Light.woff2            ← не используется
+│   ├── Roboto-Medium.woff2           ← не используется
+│   ├── ubuntu.woff2                  ← не используется
+│   └── open-sans.woff2               ← не используется
 ├── files/
-│   └── pravila-pokoriteli-arktiki.pdf   ← ваш PDF с правилами
+│   └── pravila-pokoriteli-arktiki.pdf  ← правила игры (PDF), ссылки в hero и #howto
 └── img/
-    ├── hero-cover.jpg          (обложка коробки — 1-я страница коробка.pdf)
-    ├── og-image.jpg            (1200×630 для соцсетей)
-    ├── favicon-32.png
-    ├── favicon-180.png
-    ├── gallery-scientist.jpg   (карта «Учёный»)
-    ├── gallery-guide.jpg       (карта «Проводник»)
-    ├── gallery-doctor.jpg      (карта «Врач»)
-    ├── gallery-engineer.jpg    (карта «Инженер»)
-    ├── gallery-data-fram.jpg   (карта данных «Фрам»)
-    ├── gallery-data-norge.jpg  (карта данных «Дирижабль Норге»)
-    ├── gallery-tool-compass.jpg
-    ├── gallery-tool-iceaxe.jpg
-    ├── gallery-res-fuel.jpg
-    ├── gallery-res-food.jpg
-    ├── gallery-hex-pole.jpg
-    └── gallery-hex-aurora.jpg
+    ├── hero-cover.webp               ← фон hero (используется; фактически PNG 1024×1024)
+    ├── og-image.jpg                  ← 1200×630 для соцсетей (пока не подключён; фактически PNG)
+    ├── favicon-32.png                ← используется
+    ├── favicon-180.png               ← используется (apple-touch-icon)
+    ├── gallery-scientist.webp        ← карта специалиста «Учёный»
+    ├── gallery-guide.webp            ← карта специалиста «Проводник»
+    ├── gallery-doctor.webp           ← карта специалиста «Врач»
+    ├── gallery-engineer.webp         ← карта специалиста «Инженер»
+    ├── gallery-data-fram.webp        ← карта данных «Фрам»
+    ├── gallery-data-norge.webp       ← карта данных «Норге»
+    ├── gallery-hex-pole.webp         ← гекс «Северный полюс»
+    ├── gallery-hex-aurora.webp       ← гекс «Полярное сияние»
+    ├── gallery-tool-compass.webp     ← не используется
+    ├── gallery-tool-iceaxe.webp      ← не используется
+    ├── gallery-res-fuel.webp         ← не используется
+    └── gallery-res-food.webp         ← не используется
+
+Примечания:
+• JS вынесен из index.html в отдельный файл script.js.
+• Изображения галереи и hero подключены с расширением .webp, но фактически являются PNG/JPEG.
+• Не используются: Roboto-Black|Light|Medium.woff2, ubuntu.woff2, open-sans.woff2; gallery-res-food.webp, gallery-res-fuel.webp, gallery-tool-compass.webp, gallery-tool-iceaxe.webp.
+• img/og-image.jpg подготовлен, но OG/Twitter мета-теги в <head> отсутствуют.
+• CSS использует font-weight 900/300, подключены только Pobeda 400/700.
